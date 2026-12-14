@@ -62,6 +62,8 @@ spec:
       labels:
         app: backend
     spec:
+      nodeSelector:
+        kubernetes.io/arch: amd64
       containers:
         - name: backend
           # Note: Replace with your registry username once Jenkins builds this image
@@ -99,6 +101,8 @@ spec:
       labels:
         app: frontend
     spec:
+      nodeSelector:
+        kubernetes.io/arch: amd64
       containers:
         - name: frontend
           # Note: Replace with your registry username once Jenkins builds this image
