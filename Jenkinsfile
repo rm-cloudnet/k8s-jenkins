@@ -10,7 +10,7 @@ pipeline {
 
     environment {
         DOCKER_CREDS_ID = 'docker-hub-credentials'
-        AWS_CREDS_ID    = 'jenkins-deployer'
+        AWS_CREDS_ID    = 'aws-jenkins-deployer'
         AWS_REGION      = 'us-east-1'
         CLUSTER_NAME    = 'floral-indie-wardrobe'
         BACKEND_REPO    = 'rmcloudnet/python-backend'
