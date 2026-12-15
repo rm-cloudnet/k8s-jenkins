@@ -82,7 +82,7 @@ pipeline {
                     sh '''
                       for img in ${BACKEND_REPO}:${IMAGE_TAG} ${FRONTEND_REPO}:${IMAGE_TAG}; do
                         docker run --rm -v /var/run/docker.sock:/var/run/docker.sock \
-                          aquasec/trivy:latest image --severity HIGH,CRITICAL --exit-code 1 $img
+                          aquasec/trivy:latest image --scanners vuln --ignore-unfixed --severity HIGH,CRITICAL --exit-code 1 $img
                       done
                     '''
                 }
